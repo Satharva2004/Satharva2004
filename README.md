@@ -25,10 +25,10 @@ Atharva Sawant &nbsp;·&nbsp; Mumbai, India 🇮🇳 &nbsp;·&nbsp; Building thi
 <!-- <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31fdcavvejfkunwaz4h34rttpugq&redirect=true">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fdcavvejfkunwaz4h34rttpugq&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=true&profanity=false&bar_color=ffffff&bar_color_cover=false&mode=dark" width="200">
   
+### worked at - <a href="https://www.vahan.co/"><img src="https://vahan.co/images/vahan-logo.webp" height="40" align="middle" alt="Vahan AI" /></a><a href="https://www.kpmg.com/"><img src="https://logotyp.us/file/kpmg.svg" height="60" align="middle" alt="KPMG" /></a><a href="https://www.schbang.com/"><img src="https://d239x8eg3a54e6.cloudfront.net/Schbang%20white1-p-1080.png" height="22" align="middle" alt="Schbang" /></a>
 </a> -->
 
 
-### worked at - <a href="https://www.vahan.co/"><img src="https://vahan.co/images/vahan-logo.webp" height="40" align="middle" alt="Vahan AI" /></a><a href="https://www.kpmg.com/"><img src="https://logotyp.us/file/kpmg.svg" height="60" align="middle" alt="KPMG" /></a><a href="https://www.schbang.com/"><img src="https://d239x8eg3a54e6.cloudfront.net/Schbang%20white1-p-1080.png" height="22" align="middle" alt="Schbang" /></a>
 
 ### i build with - 
 

@@ -50,32 +50,6 @@ Atharva Sawant &nbsp;·&nbsp; Mumbai, India 🇮🇳 &nbsp;·&nbsp; Building thi
 ![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat&logo=pytorch&logoColor=EE4C2C)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat&logo=scikitlearn&logoColor=F7931E)
 
-### React Bits: Lanyard
-
-An interactive 3D ID card suspended from a customizable strap, built with React, Three.js, and CSS. Supports portrait or landscape cards, front and back artwork, multiple finishes, and drag-to-swing interaction.
-
-Install the Three.js dependency:
-
-```bash
-npm install three
-```
-
-Import the component and its stylesheet, then give its container an explicit height:
-
-```jsx
-import Lanyard from './Lanyard';
-
-<div style={{ width: '100%', height: '600px' }}>
-  <Lanyard
-    frontImage="/card-front.png"
-    backImage="/card-back.png"
-    strapImage="/band.png"
-    finish="holographic"
-  />
-</div>
-```
-
-See [React Bits](https://reactbits.dev/) for the component source and full prop reference.
 
 
 <img src="https://count.getloli.com/@Satharva2004?name=Satharva2004&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" />
